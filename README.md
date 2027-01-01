@@ -1,5 +1,34 @@
 # Thenvio
 
+<img src="docs/portfolio-cover.jpg" alt="Thenvio — Think in futures. A shared thinking canvas and MCP workspace." width="100%">
+
+**A thinking canvas for people and their AI assistants.** Turn a rough idea into a network of options, assumptions, questions and experiments, compare paths, and identify the next test instead of starting another disconnected chat.
+
+Thenvio keeps the canvas as readable, editable context. Its local-first workflow can use a shared Git repository as a team brain, while the MCP integration lets a connected assistant read and update that same canvas.
+
+## What you can do
+
+- **Explore** ideas on a freeform canvas; connect observations, alternatives and questions.
+- **Test** assumptions and record evidence, then identify the next action that would reduce uncertainty.
+- **Compare** combinations of choices with a transparent, deterministic futures scan. Synthetic crowd simulations expose possible objections; they are not research or forecasts.
+- **Connect** your own Claude or ChatGPT via MCP; the assistant works with the same canvas and shared Markdown brain.
+
+## Run locally
+
+Requires Node.js 20+. The project has no runtime package dependencies.
+
+```bash
+npm start
+# Open http://localhost:4173
+npm test
+````
+
+[Architecture](docs/ARCHITECTURE.md) · [MCP setup below](#v10--one-connector-url-for-claude-and-chatgpt)
+
+The repository is public; no open-source license has been selected. Model calls are optional and use your own model account or API key. The diagram above illustrates the decision workflow, not a screenshot or measured forecast.
+
+## Technical history and usage
+
 ## v1.1 — Crowd: a synthetic swarm reacts to your options
 
 Inspired by swarm-intelligence simulators, built the Thenvio way. In **Futures → Simulate the crowd**, a few hundred synthetic people with different traits (benefit seeking, time pressure, caution, price sensitivity, need for trust, habit strength, social influence) live in a small-world network and, round after round, take up or ignore each option — pulled by its value and by neighbours who already took it, pushed away by effort, price, trust, habit change and open risks. Dots come out of the main idea and flow into the option cards they would take up; each card shows its share.
